@@ -1,0 +1,151 @@
+.App {
+  min-height: 250vh;
+  background-color: #BAD4E6;
+}
+
+@font-face {
+  font-family: 'Sinoreta';
+  src: url('./fonts/Sinoreta_font.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'OpenDys';
+  src: url('./fonts/OpenDyslexicAlta-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+main {
+  margin-top: -40px;
+  position: relative;
+  z-index: 1;
+  padding: 0 45px;
+}
+
+.showcase {
+  width: 100%;
+  background-color: #DFF6DD;
+  height: 80vh;
+  min-height: 610px;
+  max-height: 800px;
+  box-sizing: border-box;
+  border-radius: 50px;
+  position: relative;
+  overflow: hidden;
+}
+
+.showcase video {
+  width: 100%;
+  height: 80%;
+  position: absolute;
+  top: 0;
+  left: 0; 
+  object-fit: cover;
+
+}
+
+.showcase .title {
+  width: 100%;
+  height: 100%;
+  font-family: 'Sinoreta', sans-serif;
+  background-color: #000;
+  font-size: clamp(80px, 15vw, 300px);
+  line-height: 1.3;
+  color: white;
+  mix-blend-mode: multiply;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.about-me {
+  width: 70%;
+  height: auto;
+  background-color: #000;
+  margin: 80px auto;
+  padding: 30px;
+  box-sizing: border-box;
+  font-family: 'OpenDys', sans-serif;
+  border-radius: 50px;
+}
+
+.about-me h2 {
+  color: white;
+  margin: 0 0 20px 0;
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+.about-me p {
+  color: white;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.core-skills {
+  width: 60%;
+  height: auto;
+  background-color: #000;
+  margin: 80px auto;
+  padding: 30px;
+  box-sizing: border-box;
+  font-family: 'OpenDys', sans-serif;
+  border-radius: 50px;
+}
+
+.core-skills h2 {
+  color: white;
+  margin: 0 0 20px 0;
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+
+.core-skills-content {
+  display: flex;
+  gap: 20px;
+}
+
+.core-skills .bloc1, 
+.core-skills .bloc2 {
+  flex: 1;
+  padding: 10px;
+  color: white;
+  font-size: 1.2rem;
+  line-height: 2;
+}
+
+.software-skills {
+  width: 60%;
+  height: auto;
+  background-color: #000;
+  margin: 80px auto;
+  padding: 30px;
+  box-sizing: border-box;
+  font-family: 'OpenDys', sans-serif;
+  border-radius: 50px;
+}
+
+.software-skills h2 {
+  color: white;
+  margin: 0 0 20px 0;
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+
+.software-logos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-radius: 30px;
+}
+
+.software-logos img {
+  width: 18%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 30px;
+}
+
