@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/new-portfolio/static/css/main.cc3fbc70.css",
+    "main.js": "/new-portfolio/static/js/main.eb7663d4.js",
+    "static/js/453.a84a4abc.chunk.js": "/new-portfolio/static/js/453.a84a4abc.chunk.js",
+    "static/media/Sinoreta_font.woff": "/new-portfolio/static/media/Sinoreta_font.353da951ec732cc8824f.woff",
+    "static/media/OpenDyslexicAlta-Regular.woff": "/new-portfolio/static/media/OpenDyslexicAlta-Regular.e11493f08b1a3604b7b4.woff",
+    "index.html": "/new-portfolio/index.html",
+    "main.cc3fbc70.css.map": "/new-portfolio/static/css/main.cc3fbc70.css.map",
+    "main.eb7663d4.js.map": "/new-portfolio/static/js/main.eb7663d4.js.map",
+    "453.a84a4abc.chunk.js.map": "/new-portfolio/static/js/453.a84a4abc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cc3fbc70.css",
+    "static/js/main.eb7663d4.js"
+  ]
+}
